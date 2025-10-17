@@ -1,0 +1,18 @@
+[project]
+name = "WeatherAppAPI"
+version = "0.1.0"
+description = "Weather App API"
+authors = [
+    { name = "Tobi", email = "tobijones9@gmail.com" },
+]
+license = { text = "Proprietary" }
+
+requires-python = ">=3.11"
+dependencies = [
+    "pandas>=2.3.3",
+]
+
+[tool.uv]
+dev-dependencies = [
+    # Add other dev tools like black, flake8, mypy, bandit, pytest-docker
+]
